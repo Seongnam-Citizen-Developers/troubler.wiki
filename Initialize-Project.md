@@ -43,6 +43,17 @@ node_modules
 
 `npx prettier --write .`
 
+`echo "" > ./.vscode/settings.json`
+
+```json
+// .vscode/settings.json
+
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
+```
+
 ## eslint
 
 wip
