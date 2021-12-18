@@ -85,7 +85,13 @@ module.exports = {
 // .vscode/settings.json
 {
   ...
-  "eslint.validate": ["javascript", "javascriptreact", "vue"]
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "vue"
+  ]
 }
 ```
 
