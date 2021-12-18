@@ -17,7 +17,22 @@ install vscode extension "Volar"
 
 ## prettier
 
-wip
+`npm install --save-dev --save-exact prettier`
+
+`echo {}> .prettierrc.json`
+
+```json
+// .prettierrc.json
+
+{
+  "trailingComma": "es5",
+  "tabWidth": 2,
+  "semi": false,
+  "singleQuote": true
+}
+```
+
+`npx prettier --write .`
 
 ## eslint
 
