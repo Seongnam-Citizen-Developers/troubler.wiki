@@ -17,6 +17,8 @@ install vscode extension "Volar"
 
 ## prettier
 
+[Official Prettier Guide](https://prettier.io/docs/en/install.html)
+
 `npm install --save-dev --save-exact prettier`
 
 `echo {}> .prettierrc.json`
@@ -56,7 +58,43 @@ node_modules
 
 ## eslint
 
-wip
+[Official Vue ESLint Guide](https://eslint.vuejs.org/user-guide/)
+
+`npm install --save-dev eslint eslint-plugin-vue eslint-config-prettier`
+
+`echo "" > .eslintrc.js`
+
+```javascript
+// .eslintrc.js
+
+module.exports = {
+  extends: [
+    // add more generic rulesets here, such as:
+    'eslint:recommended',
+    'plugin:vue/vue3-recommended',
+    // 'plugin:vue/recommended' // Use this if you are using Vue.js 2.x.
+  ],
+  rules: {
+    // override/add rules settings here, such as:
+    // 'vue/no-unused-vars': 'error'
+  },
+}
+```
+
+```json
+// .vscode/settings.json
+{
+  ...
+  "eslint.validate": ["javascript", "javascriptreact", "vue"]
+}
+```
+
+```json
+// .vscode/settings.json
+{
+  "recommendations": [ ..., "dbaeumer.vscode-eslint"]
+}
+```
 
 ## vue-router
 
