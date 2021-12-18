@@ -32,6 +32,15 @@ install vscode extension "Volar"
 }
 ```
 
+`echo "" > .prettierignore`
+
+```.gitignore
+// .prettierignore
+
+dist
+node_modules
+```
+
 `npx prettier --write .`
 
 ## eslint
