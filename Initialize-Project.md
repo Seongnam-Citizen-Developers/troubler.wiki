@@ -202,3 +202,11 @@ app.mount('#app')
     <router-link :to="{ name: 'masteryBookShare' }">특성판 공유</router-link>
 </template>
 ```
+
+```json
+//.vscode/extensions.json
+
+{
+  "recommendations": [..., "bradlc.vscode-tailwindcss"]
+}
+```
