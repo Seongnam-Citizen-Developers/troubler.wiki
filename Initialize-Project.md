@@ -58,6 +58,10 @@ node_modules
 
 ## eslint
 
+**ESLint for Vue 3.2 is not stable.**
+
+**Don't apply it to the project until it stabilizes.**
+
 [Official Vue ESLint Guide](https://eslint.vuejs.org/user-guide/)
 
 `npm install --save-dev eslint eslint-plugin-vue eslint-config-prettier`
