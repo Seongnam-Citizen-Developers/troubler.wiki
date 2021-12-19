@@ -109,7 +109,40 @@ module.exports = {
 
 ## vue-router
 
-wip
+`npm install vue-router@4`
+
+```ts
+// router.ts
+
+import { createRouter, createWebHistory, RouteRecordRaw } from 'vue-router'
+
+import Index from './pages/index.vue'
+import MasteryBookShare from './pages/mastery-book-share.vue'
+
+const routes: RouteRecordRaw[] = [
+  { path: '/', component: Index },
+  { path: '/mastery/book/share', component: MasteryBookShare },
+]
+
+const Router = createRouter({
+  history: createWebHistory(),
+  routes,
+})
+
+export default Router
+```
+
+```ts
+// main.ts
+
+import { createApp } from 'vue'
+import App from './App.vue'
+import Router from './router'
+
+const app = createApp(App)
+app.use(Router)
+app.mount('#app')
+```
 
 ## tailwindcss
 
