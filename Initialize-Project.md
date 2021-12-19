@@ -150,4 +150,55 @@ app.mount('#app')
 
 ## tailwindcss
 
-wip
+[Tailwindcss Official Guide](https://tailwindcss.com/docs/guides/vite)
+
+`npm install -D tailwindcss postcss autoprefixer`
+
+`npx tailwindcss init -p`
+
+```javascript
+// tailwind.config.js
+
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{vue,js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+
+```css
+/* index.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+```typescript
+// main.ts
+
+import { createApp } from 'vue'
+import App from './App.vue'
+import Router from './router'
+import './index.css'
+
+const app = createApp(App)
+app.use(Router)
+app.mount('#app')
+```
+
+```html
+// index.vue
+
+<template>
+    <h1 class="text-3xl font-bold underline">Troubler</h1>
+    <p>Community Service for TROUBLESHOOTER</p>
+
+    <router-link :to="{ name: 'masteryBookShare' }">특성판 공유</router-link>
+</template>
+```
