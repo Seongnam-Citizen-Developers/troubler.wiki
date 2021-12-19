@@ -120,8 +120,12 @@ import Index from './pages/index.vue'
 import MasteryBookShare from './pages/mastery-book-share.vue'
 
 const routes: RouteRecordRaw[] = [
-  { path: '/', component: Index },
-  { path: '/mastery/book/share', component: MasteryBookShare },
+  { name: 'index', path: '/', component: Index },
+  {
+    name: 'masteryBookShare',
+    path: '/mastery/book/share/:code?', // nullable param
+    component: MasteryBookShare,
+  },
 ]
 
 const Router = createRouter({
