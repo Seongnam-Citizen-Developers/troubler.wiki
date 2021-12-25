@@ -1,6 +1,6 @@
 # 001주차
 
-김주호 안건
+### 김주호 안건
 무엇을 개발할지에 대해서
 게시판
 다국어 => 공식 트러블슈터 디코 등
@@ -23,11 +23,11 @@ id화 시켜서 우리가 translation json static
 
 https://github.com/Seongnam-Citizen-Developers/troubler/wiki/Initialize-Project
 
-Sloppy-cat
+### Sloppy-cat
 기술스택의 선택에 관한 안건
 노예지원자에 대한 안건
 
-SpookyJelly
+### SpookyJelly
 무엇을 개발해야하나요
 막상 시간 내서 뭐할라고 해도 뭘 해야할지 모르겠음 (오늘 해결 예정)
 
