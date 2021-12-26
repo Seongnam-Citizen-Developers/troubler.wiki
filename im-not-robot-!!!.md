@@ -25,5 +25,4 @@
 
 https://developers.google.com/recaptcha/docs/v3
 
-- 가격 100만개까지 무료
-- 이후 1개당 1원
+- 가격 100만개까지 무료 이후 1개당 1원
