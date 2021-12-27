@@ -29,8 +29,8 @@ https://developers.google.com/recaptcha/docs/v3
 
 #### labeling reward captcha
 
-리워드가 있는 captcha 자체가 이미지 라벨링을 좆간한테 시키기때문에 라벨링 작업에 대한 수익이 나오는것
+리워드가 있는 captcha는 학습에 쓰이는 데이터 이미지 라벨링을 유저에게 시키며 이에 대한 라벨링 작업에 대한 수익이 나옴
 
-캡챠가 좆같으면 좆같을수록 수익이 높아지는데 2captcha나 captchaTypers같은건 건당 1원까지도 나온다고 함
+캡챠가 어려우면 어려울수록 수익이 높아지는데 2captcha나 captchaTypers같은건 건당 1원까지도 나온다고 함
 
-hchptcha에 경우에는 따로 구체적인 금액내용은 없는데 건당 1원보다 적은건 확실함
+hchptcha에 경우에는 따로 구체적인 금액내용은 없지만 앞서 이야기한 캡챠가 리워드 비용이 가장 높은것으로 알려져있기 때문에 건당 1원보다 적을것으로 예상
