@@ -26,3 +26,11 @@
 https://developers.google.com/recaptcha/docs/v3
 
 - 가격 100만개까지 무료 이후 1개당 1원
+
+#### labeling reward captcha
+
+리워드가 있는 captcha 자체가 이미지 라벨링을 좆간한테 시키기때문에 라벨링 작업에 대한 수익이 나오는것
+
+캡챠가 좆같으면 좆같을수록 수익이 높아지는데 2captcha나 captchaTypers같은건 건당 1원까지도 나온다고 함
+
+hchptcha에 경우에는 따로 구체적인 금액내용은 없는데 건당 1원보다 적은건 확실함
