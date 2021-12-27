@@ -101,7 +101,7 @@ module.exports = {
 ```
 
 ```json
-// .vscode/settings.json
+// .vscode/extensions.json
 {
   "recommendations": [ ..., "dbaeumer.vscode-eslint"]
 }
