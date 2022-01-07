@@ -25,3 +25,15 @@ CDN으로 Direct Download 하는 방법이 있으나, yarn 등의 패키지 매�
 
 - yarn add vue-i18n@next
 
+
+## 사용법
+
+
+temaplate랑 script에서 사용하는 방법이 다른다.
+
+temaplate에서는 Vue I18n에 inject된 translation API를 $t 표기를 이용해서 콧수염 표기법으로 이용할 수 있다.
+
+반면 Javascript 에서는 VueI18n 인스턴스를 생성한 이후 Vue app의 미들웨어(?? 표현이 정확한지는 모르겠음) 로서 use 해야한다.
+
+이렇게 해야지 각 컴포넌트가 this.$18n으로 VueI18n 인스턴스에 접근할 수 있다. 이 점으로 미루어보아, VueI18n은 글로벌 속성을 가지고 있는 것으로 추측된다.
+
